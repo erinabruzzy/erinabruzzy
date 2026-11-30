@@ -1,5 +1,7 @@
 # Hi, I'm [Erin](https://github.com/erinabruzzy)
 
+![Github stats](https://github-readme-stats.vercel.app/api?username=erinabruzzy)
+
 ### **Data Science and Analytics MSc** at Georgetown University, graduating in **December 2026**
 
 ## Coursework
