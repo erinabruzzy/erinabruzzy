@@ -6,6 +6,12 @@ LinkedIn URL: https://www.linkedin.com/in/erinbrzusek/
 
 ## Coursework
 
+### [DSAN5300 - Predicting Success in LLM Benchmark Scores](https://github.com/erinabruzzy/DSAN5300)
+
+A team project analyzing model performance on the MMLU-Pro benchmark. The project engineers linguistic and embedding-based question features and uses XGBoost to predict model success and identify the factors associated with incorrect answers.
+
+**Topics:** Machine learning · LLM evaluation · Feature engineering · NLP
+
 ### [DSAN6400 - Text Co-Occurrence Network Analysis](https://github.com/erinabruzzy/DSAN6400)
 
 A comparative network study of the New Testament Gospels and the Qur'an. The project constructs co-occurrence networks and compares graph topology, node centrality, degree distributions, and community structure across two distinct literary traditions.
