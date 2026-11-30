@@ -1,8 +1,8 @@
 # Hi, I'm [Erin](https://github.com/erinabruzzy)
 
-![Github stats](https://github-readme-stats.vercel.app/api?username=erinabruzzy)
-
 ### **Data Science and Analytics MSc** at Georgetown University, graduating in **December 2026**
+
+LinkedIn URL: https://www.linkedin.com/in/erinbrzusek/
 
 ## Coursework
 
@@ -35,5 +35,3 @@ A multi-container semantic movie recommendation system built with FastAPI, a vec
 A big-data project that collects and analyzes New York City shelter reports to build an interactive dashboard. It tracks daily census totals, shelter populations, intake records, unusual changes, and forecasts.
 
 **Topics:** Big data · Cloud computing · Forecasting · Dashboards
-
-### LinkedIn URL: https://www.linkedin.com/in/erinbrzusek/
