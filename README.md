@@ -30,7 +30,7 @@ A team project examining sentiment and linguistic bias in millions of internatio
 
 **Topics:** NLP · Sentiment analysis · Statistical modeling
 
-### [DSAN6700 - Eenie Meenie Movies](https://github.com/erinabruzzy/DSAN6700)
+### [DSAN6700 - Eenie Meenie Movies](https://github.com/rvt9bx/dsan6700-project)
 
 A multi-container semantic movie recommendation system built with FastAPI, a vector database, and a web interface. The system supports both solo and group recommendations and includes monitoring and deployment infrastructure.
 
